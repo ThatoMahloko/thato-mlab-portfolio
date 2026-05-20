@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* Add a black background color to the top navigation */
+        .topnav {
+            /* background-color: #333; */
+            overflow: hidden;
+        }
+
+        /* Style the links inside the navigation bar */
+        .topnav a {
+            float: left;
+            color: #000000;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        /* Change the color of links on hover */
+        .topnav a:hover {
+            /* background-color: #000000; */
+            /* color: black; */
+        }
+
+        /* Add a color to the active/current link */
+        .topnav a.active {
+            /* background-color: #04AA6D; */
+            color: rgb(0, 0, 0);
+        }
+
+        /* Right-aligned section inside the top navigation */
+        .topnav-right {
+            float: right;
+        }
+
+        .internal_body {
+            border-style: solid;
+            border-width: 1px;
+            height: 400;
+        }
+
+        .internal_content {
+            padding-top: 20px;
+            display: flex;
+            /* background-color: DodgerBlue; */
+        }
+
+        .internal_content div {
+            justify-content: space-between;
+        }
+
+        .text-block1 {
+            background-color: none;
+            /* word-wrap: break-word */
+            width: 900px;
+            /* right:100px; */
+
+        }
+
+        .image-container {
+            margin-left: 410px;
+            width: 300px;
+            height: 300px;
+            margin-bottom: 25px;
+
+        }
+
+        .image-container img {
+            border-radius: 50%;
+            height: 300px;
+            width: 300px;
+            padding-top: 15px
+        }
+
+        .nested-center {
+            padding-top: 20px;
+            display: flex;
+            /* border-top: #000000; */
+            /* border-left: 10px; */
+        }
+
+        .address img {
+            border-radius: 50%;
+            margin-right: 20px;
+        }
+
+        .quicklink {
+            padding-left: 350px
+        }
+
+        .embed-map-fixed {
+            position: relative;
+            text-align: right;
+            width: 400px;
+            height: 200px;
+            padding-left: 300px;
+        }
+
+        .embed-map-container {
+            overflow: hidden;
+            background: none !important;
+            width: 400px;
+            height: 200px;
+        }
+
+        .embed-map-frame {
+            width: 400px !important;
+            height: 200px !important;
+        }
+    </style>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="topnav">
+        <a class="active" href="#home">Logo</a>
+
+        <div class="topnav-right">
+            <a href="#search">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#about">Contact Us</a>
+        </div>
+    </div>
+    <div class="internal_body">
+        <iframe width="1714" height="400" src="https://www.youtube.com/embed/iXv8jcp8JtQ?si=2gaA_cHkHAjXm-V9"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="internal_content">
+        <div class="text-block1">
+            <h1>Thato Mahloko</h1>
+            <p>
+                Passionate and detail-oriented developer with over 3 years of experience building modern web and mobile
+                applications using React.js, React Native, and backend technologies including Node.js and .NET Core.
+            </p>
+            <!-- </br> -->
+            <p>
+                Proven ability to develop responsive user interfaces, integrate RESTful APIs, manage application state
+                effi ciently, and collaborate in Agile/Scrum teams. Strong foundation in JavaScript/TypeScript, database
+                integration (Firebase NoSQL), and delivering high-quality, scalable solutions
+            </p>
+            </p>
+            Eager to bring strong frontend expertise and growing backend capabilities to a dynamic team building robust
+            full-stack applications with React and Node.js.
+        </div>
+        <div class="image-container">
+            <img src="./image/IMG-20230502-WA0001.jpg" width="300px" height="300px"></img>
+        </div>
+    </div>
+    <hr>
+    <div class="nested-center">
+        <div class="address">
+            <img src="./image/boy.webp" width="100px" height="100px"></img>
+            <img src="./image/boy.webp" width="100px" height="100px"></img>
+            <img src="./image/boy.webp" width="100px" height="100px"></img>
+
+        </div>
+
+        <h1 class="quicklink">QUICK LINK</h1>
+
+        <div class="embed-map-fixed">
+            <div class="embed-map-container"><iframe class="embed-map-frame" frameborder="0" scrolling="no"
+                    marginheight="0" marginwidth="0"
+                    src="https://maps.google.com/maps?width=400&height=200&hl=en&q=University%20of%20Oxford&t=&z=14&ie=UTF8&iwloc=B&output=embed"></iframe><a
+                    href="https://brushjjaemu.net"
+                    style="font-size:2px!important;color:gray!important;position:absolute;bottom:0;left:0;z-index:1;max-height:1px;overflow:hidden">Brush
+                    Jjaemu</a></div>
+
+        </div>
+    </div>
+</body>
+
+</html>
